@@ -176,7 +176,6 @@ https://fungts.github.io/FunGT/
 
 ## Roadmap
 
-- [ ] Path tracing renderer integration (PBR branch in progress)
 - [ ] SYCL-accelerated physics in main branch
 - [ ] Mesh editing capabilities
 - [ ] Rigging and skinning tools
