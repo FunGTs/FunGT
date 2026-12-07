@@ -1,7 +1,7 @@
 # FunGT (Fun Graphics Tool)
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/FunGTs/FunGT/blob/main/fungt_logo.png?raw=true">
-  <img src="https://github.com/FunGTs/FunGT/blob/main/fungl_logo.png?raw=true" alt="Alt text for your logo">
+  <img src="https://github.com/FunGTs/FunGT/blob/main/fungt_logo_white.png?raw=true" alt="Alt text for your logo">
 </picture>
 
 
