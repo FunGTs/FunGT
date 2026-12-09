@@ -31,7 +31,6 @@ The project focuses on making advanced 3D graphics capabilities accessible by su
 ### Architecture
 - **Dual Backend Support** - CUDA and SYCL for GPU-accelerated compute
 - **Modular Design** enabling easy feature extension
-- **Cross-platform** (Linux with planned Windows support)
 
 ## Screenshots
 ### PBR Path Tracing
